@@ -1,0 +1,30 @@
+{
+    "Logistic Regression": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0
+    },
+    "Naive Bayes": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0
+    },
+    "Passive Aggressive": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1_Score": 1.0
+    },
+    "confusion_matrix": [
+        [
+            37,
+            0
+        ],
+        [
+            0,
+            63
+        ]
+    ]
+}
